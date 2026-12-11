@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="FocusNote helps you organize tasks and notes in one place so you can get more done.">
+	<title>FocusNote | Organize Your Day and Get More Done</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="css/stayl.css">
+</head>
+<body>
+	<header class="site-header">
+		<a class="brand" href="#top" aria-label="FocusNote home">FocusNote</a>
+		<a class="header-link" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+	</header>
+
+	<main id="top">
+		<section class="hero section-shell" aria-labelledby="hero-title">
+			<div class="hero-copy">
+				<p class="eyebrow"><span></span> Your day, in focus</p>
+				<h1 id="hero-title">Organize Your Day and <em>Get More Done</em></h1>
+				<p class="hero-description">FocusNote helps you easily organize your tasks and notes in one place.</p>
+				<a class="button button-primary" href="#contact">Try the app now <span aria-hidden="true">→</span></a>
+			</div>
+			<div class="hero-panel" aria-label="FocusNote task overview">
+				<div class="panel-topline"><span>Tuesday, 24 September</span><span class="panel-dot"></span></div>
+				<h2>Good morning, Alex</h2>
+				<p class="panel-subtitle">Here’s what’s on your mind.</p>
+				<div class="task-list">
+					<div class="task is-done"><span class="check">✓</span><span>Plan the week ahead</span></div>
+					<div class="task"><span class="check"></span><span>Draft project notes</span><b>Today</b></div>
+					<div class="task"><span class="check"></span><span>Take a mindful break</span><b>3:00 PM</b></div>
+				</div>
+				<div class="progress-row"><span>Daily progress</span><strong>67%</strong></div>
+				<div class="progress-track"><span></span></div>
+			</div>
+		</section>
+
+		<section class="features section-shell" aria-labelledby="features-title">
+			<div class="section-heading">
+				<p class="eyebrow"><span></span> Everything in one place</p>
+				<h2 id="features-title">A calmer way to <em>move forward.</em></h2>
+			</div>
+			<div class="feature-grid">
+				<article class="feature-card">
+					<div class="feature-icon icon-tasks" aria-hidden="true">☷</div>
+					<h3>Task organization</h3>
+					<p>Turn scattered to-dos into a clear, manageable plan for the day.</p>
+				</article>
+				<article class="feature-card">
+					<div class="feature-icon icon-notes" aria-hidden="true">✎</div>
+					<h3>Note saving</h3>
+					<p>Keep ideas, details, and important thoughts close to the work they support.</p>
+				</article>
+				<article class="feature-card">
+					<div class="feature-icon icon-progress" aria-hidden="true">↗</div>
+					<h3>Progress tracking</h3>
+					<p>See your momentum at a glance and make every small win count.</p>
+				</article>
+			</div>
+		</section>
+
+		<section class="contact section-shell" id="contact" aria-labelledby="contact-title">
+			<div class="contact-intro">
+				<p class="eyebrow"><span></span> Let’s talk</p>
+				<h2 id="contact-title">Have a question?<br><em>We’re here.</em></h2>
+				<p>Tell us what’s on your mind. We’d love to hear from you.</p>
+			</div>
+			<form id="contact-form" class="contact-form">
+				<label for="name">Name</label>
+				<input type="text" id="name" name="name" autocomplete="name" placeholder="Your name" required>
+				<label for="email">Email</label>
+				<input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+				<label for="message">Message</label>
+				<textarea id="message" name="message" rows="4" placeholder="How can we help?" required></textarea>
+				<button class="button button-dark" type="submit">Send message <span aria-hidden="true">→</span></button>
+				<p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+			</form>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="section-shell footer-inner">
+			<strong>Start organizing your day with FocusNote</strong>
+			<span>© 2024 FocusNote</span>
+		</div>
+	</footer>
+	<script src="js/script.js"></script>
+</body>
+</html>
